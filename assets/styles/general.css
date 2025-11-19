@@ -1,0 +1,20 @@
+:root {
+  --clr-1: #fff;
+  --clr-2: #ff6767;
+  --clr-3: #565454;
+  --clr-4: #008BD9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a{
+  text-decoration: none;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
